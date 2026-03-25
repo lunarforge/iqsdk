@@ -1,0 +1,14 @@
+name: foreach
+jobs:
+  main:
+    steps:
+      - uses: prompts/generate.md
+
+      - foreach:
+          job: process
+
+      - uses: prompts/reduce.md
+
+  process:
+    steps:
+      - uses: prompts/process.md

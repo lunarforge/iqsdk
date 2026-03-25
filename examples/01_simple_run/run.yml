@@ -1,0 +1,5 @@
+name: summarize
+jobs:
+  main:
+    steps:
+      - uses: prompts/summarize.md

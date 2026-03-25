@@ -1,0 +1,23 @@
+name: routing
+jobs:
+  main:
+    steps:
+      - uses: prompts/classify.md
+        switch:
+          - when: choice == "technical"
+            route: technical
+          - when: choice == "general"
+            route: general
+        default: fallback
+
+  technical:
+    steps:
+      - uses: prompts/technical.md
+
+  general:
+    steps:
+      - uses: prompts/general.md
+
+  fallback:
+    steps:
+      - uses: prompts/fallback.md

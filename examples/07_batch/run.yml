@@ -1,0 +1,5 @@
+name: batch-process
+jobs:
+  main:
+    steps:
+      - uses: prompts/process.md

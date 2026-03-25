@@ -1,0 +1,1 @@
+Artificial intelligence has transformed the healthcare industry by enabling faster diagnosis, personalized treatment plans, and drug discovery. Machine learning models can analyze medical images with accuracy rivaling human experts, while natural language processing helps extract insights from clinical notes and research papers.

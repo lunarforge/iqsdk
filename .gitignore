@@ -1,0 +1,10 @@
+# Claude Code local config
+.claude/
+
+# Go build artifacts
+*.test
+*.out
+profile.cov
+
+# macOS
+.DS_Store

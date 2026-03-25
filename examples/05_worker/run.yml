@@ -1,0 +1,10 @@
+name: analyze
+jobs:
+  main:
+    steps:
+      - name: analyze
+        uses: prompts/analyze.md
+        output: analysis
+
+      - name: report
+        uses: prompts/report.md
